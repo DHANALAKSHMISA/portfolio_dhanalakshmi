@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhanalakshmi | Associate UI/UX Designer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+    body { background: #0f172a; color: #e5e7eb; line-height: 1.6; }
+    a { color: #38bdf8; text-decoration: none; }
+    header { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem; }
+    header h1 { font-size: 3rem; font-weight: 700; }
+    header p { font-size: 1.2rem; margin-top: 1rem; color: #94a3b8; }
+    section { max-width: 1100px; margin: auto; padding: 4rem 2rem; }
+    h2 { font-size: 2rem; margin-bottom: 1.5rem; }
+    .about { color: #cbd5f5; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+    .card { background: #020617; padding: 2rem; border-radius: 14px; transition: all 0.3s ease; }
+    .card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(56,189,248,0.15); }
+    .card h3 { margin-bottom: 0.5rem; }
+    .tag { display: inline-block; background: #020617; border: 1px solid #1e293b; padding: 0.25rem 0.6rem; border-radius: 999px; font-size: 0.8rem; margin-right: 0.4rem; margin-top: 0.5rem; }
+    footer { text-align: center; padding: 2rem; border-top: 1px solid #1e293b; color: #94a3b8; }
+    .fade-in { animation: fade 1.2s ease forwards; }
+    @keyframes fade { from { opacity: 0; transform: translateY(20px);} to { opacity: 1; transform: translateY(0);} }
+  </style>
+</head>
+<body>
+
+<header class="fade-in">
+  <div>
+    <img src="photo.jpg" alt="Dhanalakshmi S" style="width:140px;height:140px;border-radius:50%;object-fit:cover;margin-bottom:1.5rem;border:3px solid #38bdf8;" />
+    <h1>Dhanalakshmi S</h1>
+    <p>Final Year CSE Student | Cloud & Systems Enthusiast</p>
+    <p>AWS Certified Cloud Practitioner</p>
+  </div>
+</header>
+
+<section class="about fade-in">
+  <h2>About Me</h2>
+  <p>
+    I am a final-year Computer Science Engineering student with hands-on experience in cloud computing,
+    serverless architectures, and secure system design. I have worked on real-world academic and internship
+    projects using AWS services and enjoy building reliable, scalable, and well-structured technology solutions.
+  </p>
+</section>
+
+<section class="fade-in">
+  <h2>Certifications</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>AWS Certified Cloud Practitioner</h3>
+      <p>Foundational certification covering AWS core services, cloud concepts, security, and pricing.</p>
+      <span class="tag">AWS</span><span class="tag">Cloud Fundamentals</span>
+    </div>
+    <div class="card">
+      <h3>Ultimate AWS Solutions Architect Associate – Training</h3>
+      <p>Hands-on learning in designing scalable and resilient cloud architectures.</p>
+      <span class="tag">Architecture</span><span class="tag">AWS</span>
+    </div>
+    <div class="card">
+      <h3>Infosys Springboard – Java Fundamentals</h3>
+      <p>Core Java programming concepts including OOP principles.</p>
+      <span class="tag">Java</span><span class="tag">Programming</span>
+    </div>
+  </div>
+</section>
+
+<section class="fade-in">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Cloud-Based Threat Detection & Alerting System</h3>
+      <p>
+        Developed a cloud security solution to detect suspicious activities using AWS GuardDuty and CloudTrail.
+        Implemented automated alerting with Lambda and SNS, and log analysis using Athena.
+      </p>
+      <div>
+        <span class="tag">AWS</span>
+        <span class="tag">Security</span>
+        <span class="tag">Serverless</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>SmartReceipt – Automated Receipt Processing System</h3>
+      <p>
+        Built a serverless receipt processing system using AWS S3, Textract, Lambda, and DynamoDB.
+        Enabled automated data extraction, GST validation, fraud detection, and real-time notifications.
+      </p>
+      <div>
+        <span class="tag">AWS</span>
+        <span class="tag">Serverless</span>
+        <span class="tag">Automation</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>FutureRoute – AI-Driven Career Guidance System</h3>
+      <p>
+        Designed and developed an AI-powered platform for career guidance and mock interviews using
+        Python, Flask, NLP, and machine learning techniques.
+      </p>
+      <div>
+        <span class="tag">Python</span>
+        <span class="tag">AI/ML</span>
+        <span class="tag">Flask</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fade-in">
+  <h2>Skills</h2>
+  <p>
+    Cloud Computing: Amazon Web Services (EC2, S3, Lambda, DynamoDB, SNS, GuardDuty, Athena) <br/>
+    Programming: Java, Python (Basics) <br/>
+    DevOps & IaC: AWS CloudFormation, Terraform (Basics) <br/>
+    Databases: SQL, MongoDB <br/>
+    Data & Tools: Pandas, NumPy, Power BI <br/>
+    Soft Skills: Effective Communication
+  </p>
+</section>
+
+<section class="fade-in">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:dhan22026.cs@rmkec.ac.in">dhan22026.cs@rmkec.ac.in</a></p>
+  <p>Mobile: +91 8825866937</p>
+  <p>Credly: <a href="https://www.credly.com/badges/c307fa21-abea-4261-9479-b0b8c34f960f/public_url" target="_blank">View Certifications</a></p>
+</section>
+
+<footer>
+  © 2026 Dhanalakshmi S · Cloud & Systems Enthusiast
+</footer>
+
+</body>
+</html>
